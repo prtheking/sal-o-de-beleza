@@ -1,0 +1,115 @@
+body{
+    background-color: #ffb3c1;
+}
+header {
+    background-color: #ff8fa3;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #590d22;
+    font-size: 70px;
+    margin-bottom: 10px;
+}
+
+nav a {
+    color: #590d22;
+    margin: 0 10px;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+
+.banner {
+    height: 250px;
+    background-color: #ff758f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.banner-text h2 {
+    font-size: 52px;
+    color: #590d22;
+}
+
+.services {
+    padding: 40px;
+    text-align: center;
+}
+
+.service-box {
+    background-color: #ff4d6d;
+    padding: 20px;
+    margin: 15px auto;
+    width: 80%;
+    border-radius: 8px;
+}
+
+.team {
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.team div {
+    text-align: center;
+}
+
+.team img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.contact {
+    padding: 40px;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 400px;
+    margin: auto;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+}
+
+.contact button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff69b4;
+    color: #590d22;
+    border: none;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
+
+footer {
+    background-color: #ff8fa3;
+    text-align: center;
+    padding: 20px;
+    color: #590d22;
+}
+
+footer a {
+    color: #00FFFF;
+}
+
+p{
+    color: #590d22;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 32px;
+}
